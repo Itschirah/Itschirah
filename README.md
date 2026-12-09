@@ -24,7 +24,7 @@ I'm particularly interested in combining AI and automation to make data processi
 | Project | Overview | Tools |
 |---|---|---|
 | [Bike Sales Dashboard](https://github.com/Itschirah/bike-sales-excel-dashboard) | Analyses customer purchasing patterns across demographics, regions, commute distances and car ownership to uncover potential sales opportunities. | Excel, PivotTables, Slicers |
-| [MeetFlow AI](https://github.com/Itschirah/meetflow-ai-automation) | Automates the meeting workflow by transforming transcripts into summaries, decisions, action items and follow-up emails. | Make.com, AI, Google Sheets |
+| [MeetFlow AI](https://github.com/Itschirah/meetflow-ai-automation) | Automates the meeting workflow by transforming transcripts into summaries, decisions, action items and follow-up emails. | Make.com, Google Forms, Google Sheets, Gmail, AI |
 
 ## 🎯 Areas of Interest
 

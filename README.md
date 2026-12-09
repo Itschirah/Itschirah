@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Chinaza 👋
 
-<!--
-**Itschirah/Itschirah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | Port Harcourt, Nigeria**
 
-Here are some ideas to get you started:
+> I make data clear enough to decide on, and simple enough to trust.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I analyse data, uncover meaningful patterns and build dashboards that help businesses and professionals make informed decisions and take action with confidence.
+
+## 🛠️ Tools & Technologies
+
+- **Data Analytics:** Excel, SQL, Python
+- **Data Visualisation:** Power BI, Tableau
+- **Automation:** Make.com
+- **AI:** AI-assisted workflows and process automation
+
+## 🤖 AI & Automation
+
+I build automation workflows that reduce repetitive tasks, streamline processes and improve how information moves across business operations.
+
+I'm particularly interested in combining AI and automation to make data processing, reporting and everyday business workflows more efficient.
+
+## 📊 Featured Projects
+
+| Project | Overview | Tools |
+|---|---|---|
+| [Bike Sales Dashboard](https://github.com/Itschirah/bike-sales-excel-dashboard) | Analyses customer purchasing patterns across demographics, regions, commute distances and car ownership to uncover potential sales opportunities. | Excel, PivotTables, Slicers |
+| [MeetFlow AI](https://github.com/Itschirah/meetflow-ai-automation) | Automates the meeting workflow by transforming transcripts into summaries, decisions, action items and follow-up emails. | Make.com, AI, Google Sheets |
+
+## 🎯 Areas of Interest
+
+- Exploratory Data Analysis
+- Business Intelligence
+- Data Visualisation and Storytelling
+- Customer and Business Analytics
+- AI-powered Data Workflows
+- Business Process Automation
+
+## 📫 Let's Connect
+
+- **LinkedIn:** [Chinaza Deborah Emerengini](https://www.linkedin.com/in/chinaza-deborah-emerengini/)
+- **X:** [@ItsChirah](https://x.com/ItsChirah)
+- **Email:** chinazaemerengini@gmail.com
+- **Website:** Coming soon
+
+---
+
+*Clear enough to decide on. Simple enough to trust.*

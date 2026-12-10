@@ -40,7 +40,7 @@ I'm particularly interested in combining AI and automation to make data processi
 - **LinkedIn:** [Chinaza Deborah Emerengini](https://www.linkedin.com/in/chinaza-deborah-emerengini/)
 - **X:** [@ItsChirah](https://x.com/ItsChirah)
 - **Email:** chinazaemerengini@gmail.com
-- **Website:** Coming soon
+- **Website:** [itschirah.github.io](https://itschirah.github.io)
 
 ---
 
